@@ -1,0 +1,11 @@
+requests
+rich
+dnspython
+python-whois
+beautifulsoup4
+phonenumbers
+Pillow
+colorama
+PyPDF2
+fake-useragent
+pyopenssl
